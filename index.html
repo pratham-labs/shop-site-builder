@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Shop</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    line-height: 1.6;
+    background: #fafafa;
+  }
+  header {
+    text-align: center;
+    padding: 48px 20px 24px;
+  }
+  header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+  }
+  header p {
+    font-size: 16px;
+    color: #555;
+  }
+  main {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 24px 20px;
+  }
+  .about {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 32px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  }
+  .about h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+  .whatsapp-wrap {
+    text-align: center;
+    margin: 32px 0;
+  }
+  .whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #25D366;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 14px 28px;
+    border-radius: 30px;
+    transition: background 0.2s;
+  }
+  .whatsapp-btn:hover {
+    background: #1ebe5b;
+  }
+  footer {
+    text-align: center;
+    padding: 24px 20px;
+    font-size: 13px;
+    color: #888;
+  }
+  @media (max-width: 480px) {
+    header h1 { font-size: 24px; }
+    .whatsapp-btn { width: 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>My Shop</h1>
+  <p>Quality products, straight to your doorstep</p>
+</header>
+
+<main>
+  <section class="about">
+    <h2>About Us</h2>
+    <p>We are a small local shop dedicated to bringing you quality products at honest prices. Browse our offerings and reach out anytime for orders or questions.</p>
+  </section>
+
+  <div class="whatsapp-wrap">
+    <a class="whatsapp-btn" href="https://wa.me/9425875517" target="_blank" rel="noopener">
+      Order on WhatsApp
+    </a>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2024 My Shop. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
